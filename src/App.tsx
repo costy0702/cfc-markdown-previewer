@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import { useState } from "react";
 import './App.css';
-import ReactMarkdown from 'react-markdown';
+import ReactMarkdown from "react-markdown";
 
 const defaultMarkdown = `
 # Welcome to my React Markdown Previewer!
